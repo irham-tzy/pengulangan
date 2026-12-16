@@ -1,0 +1,14 @@
+const prompt = require('prompt-sync')();
+let jumlah = 0;
+let hasil = "";
+
+for (let i = 1; i <= 5; i++) {
+    jumlah += i;
+    hasil += i;
+
+    if (i < 5) {
+        hasil += " + ";
+    }
+}
+
+console.log(hasil + " = " + jumlah);
